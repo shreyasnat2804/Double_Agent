@@ -1,0 +1,4 @@
+{"timestamp": "2025-12-01T07:57:32.717353", "user_message": "Please explain quantum mechanics in detail.", "used_optimization": true, "optimized_prompt": null, "final_response": "Fallback Answer", "error": null}
+{"timestamp": "2025-12-01T07:57:32.717858", "user_message": "Please explain quantum mechanics in detail.", "used_optimization": true, "optimized_prompt": "Better Prompt", "final_response": "Final Answer", "error": null}
+{"timestamp": "2025-12-01T08:06:17.476118", "user_message": "Please explain quantum mechanics in detail.", "used_optimization": true, "optimized_prompt": null, "final_response": "Fallback Answer", "error": null}
+{"timestamp": "2025-12-01T08:06:17.476674", "user_message": "Please explain quantum mechanics in detail.", "used_optimization": true, "optimized_prompt": "Better Prompt", "final_response": "Final Answer", "error": null}

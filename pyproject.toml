@@ -1,0 +1,26 @@
+[project]
+name = "llm_pipeline"
+version = "0.1.0"
+description = "A 2-layer LLM pipeline with optimizer and responder"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.ruff]
+line-length = 88
+target-version = "py39"
+
+[tool.black]
+line-length = 88
+target-version = ['py39']
+
+[tool.mypy]
+python_version = "3.9"
+strict = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+addopts = "-ra -q"
+testpaths = [
+    "tests",
+]
